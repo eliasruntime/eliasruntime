@@ -14,6 +14,8 @@ Our [dense BF16 audit](https://github.com/ada-yuewu/llm-eval-silent-traps/blob/m
 
 My role was **Systems & Evaluation Engineering**, covering library architecture, the GPU benchmark harness, automated verification, and packaging.
 
+[kv-attribution-inversion](https://github.com/ada-yuewu/kv-attribution-inversion) pairs 486 offline checks with a CPU example for patching attention probabilities and values in grouped-query attention. In our held-out test, patching a single query head restored more source pairs than patching all four heads that share its keys and values.
+
 ## AI Infrastructure Economics
 
 I lead [AI Infra Credit](https://aiinfracredit.com/en/about). We publish reproducible [capex and cash flow ledgers](https://aiinfracredit.com/en/research/september-capex-who-paid-for-the-buildout) based on public filings, [GPU pricing data](https://aiinfracredit.com/en/research/aws-gpu-prices-and-the-flexibility-premium), and [models of cost per accepted task](https://aiinfracredit.com/en/agent-cost).
